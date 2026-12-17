@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nayab Book Agency — Books &amp; All School Stationery (Zarobi &amp; Topi)</title>
+  <meta name="description" content="Nayab Book Agency Zarobi & Topi — Books, Pens, Colors, Art Supplies & All School Stationery at Wholesale & Retail Rates." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <div class="brand-pill">
+          <span class="dot"></span>
+          <span id="shop-subtitle">Books &amp; All School Stationery</span>
+        </div>
+        <h1 class="brand-title" id="shop-name">NAYAB BOOK AGENCY</h1>
+        <div class="brand-urdu urdu-text" id="shop-urdu-name">نایاب بک ایجنسی زروبی</div>
+      </div>
+
+      <div class="city-box">
+        <div class="city-name" id="shop-city">ZAROBI &amp; TOPI</div>
+        <div class="city-sub" id="shop-badge">Wholesale &amp; Retail</div>
+        <div class="quick-contacts">
+          <a id="hero-wa-1" class="quick-chip" href="https://wa.me/923349249447" target="_blank" rel="noopener noreferrer">Zarobi: 0334-9249447</a>
+          <a id="hero-wa-2" class="quick-chip" href="https://wa.me/923149765973" target="_blank" rel="noopener noreferrer">Topi: 0314-9765973</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container urdu-banner-wrap">
+    <div class="urdu-banner">
+      <span class="spark">✦</span>
+      <span class="urdu-text" id="shop-urdu-tagline">تمام اسکول اسٹیشنری، کتابیں اور آفس سپلائی ہول سیل ریٹ پر دستیاب ہیں</span>
+      <span class="spark">✦</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="toolbar">
+      <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Product Categories"></div>
+      <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Search pens, colors, stationery..." aria-label="Search items" />
+      </div>
+    </div>
+
+    <div class="hint-bar">
+      <span>Click any item to view full picture, details &amp; order on WhatsApp.</span>
+      <span id="item-count"></span>
+    </div>
+
+    <section id="featured-section" class="featured-grid"></section>
+
+    <div id="catalog-divider" class="section-divider">
+      <div class="divider-line"></div>
+      <div class="divider-pill">★ All Stationery &amp; School Items ★</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <section id="items-section" class="items-grid"></section>
+    <div id="empty-state" class="empty-state" style="display:none;">No matching items found. Try another search or category.</div>
+
+    <section class="guarantee-bar">
+      <span class="guarantee-badge" id="shop-guarantee-en">Wholesale &amp; Retail Rates Available</span>
+      <div class="guarantee-urdu">
+        <span class="urdu-text" id="shop-guarantee-ur">معیاری، قابل اعتماد اور مناسب نرخ • ہول سیل اور پرچون دستیاب</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="branches-grid">
+        <div class="branch-card">
+          <div class="branch-head">
+            <span class="branch-name" id="b1-name">Zarobi Branch (زروبی)</span>
+            <a class="branch-phone" id="b1-phone-link" href="tel:03349249447">
+              <span>📞</span>
+              <span id="b1-phone">0334-9249447</span>
+            </a>
+          </div>
+          <div class="branch-addr urdu-text" id="b1-address">نزد عمران باورچی خلجو، گاؤں زروبی</div>
+        </div>
+
+        <div class="branch-card">
+          <div class="branch-head">
+            <span class="branch-name" id="b2-name">Topi Branch (ٹوپی)</span>
+            <a class="branch-phone" id="b2-phone-link" href="tel:03149765973">
+              <span>📞</span>
+              <span id="b2-phone">0314-9765973</span>
+            </a>
+          </div>
+          <div class="branch-addr" id="b2-address">Near Khyber Bank, Topi (نزد خیبر بینک، ٹوپی)</div>
+        </div>
+      </div>
+
+      <div class="footer-team">
+        <div id="shop-team">Owner: Shafaqat Khan • Manager: Arshad Amin</div>
+        <div>Nayab Book Agency — Books &amp; All School Stationery</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ITEM DETAILS MODAL -->
+  <div id="item-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div class="modal-category" id="modal-category"></div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <div class="modal-urdu urdu-text" id="modal-urdu-title"></div>
+        </div>
+        <button class="close-btn" id="modal-close" type="button" aria-label="Close item details">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-image-box">
+          <img id="modal-img" src="" alt="" />
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box highlight">
+            <div class="stat-label">Price / Rate</div>
+            <div class="stat-value" id="modal-price"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Pack / Unit</div>
+            <div class="stat-value" id="modal-pack"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Availability</div>
+            <div class="stat-value" id="modal-stock"></div>
+          </div>
+        </div>
+
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div id="modal-highlights-wrap" class="detail-section" style="display:none;">
+          <h4>Item Highlights</h4>
+          <ul id="modal-highlights-list" class="detail-list"></ul>
+        </div>
+
+        <div class="modal-actions">
+          <a id="modal-wa-1" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp Zarobi</a>
+          <a id="modal-wa-2" class="btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp Topi</a>
+          <a id="modal-call-1" class="btn-call" href="tel:03349249447">Call Zarobi: 0334-9249447</a>
+          <a id="modal-call-2" class="btn-call" href="tel:03149765973">Call Topi: 0314-9765973</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/shop-data.js"></script>
+  <script>
+    (function () {
+      const STORAGE_KEY = 'nayab_shop_catalog_override_v1';
+
+      function loadCatalog() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (parsed && Array.isArray(parsed.items)) {
+              return parsed;
+            }
+          }
+        } catch (err) {
+          console.warn('Could not read saved catalog override:', err);
+        }
+        return window.DEFAULT_SHOP_CATALOG;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      const catalog = loadCatalog();
+      const shop = catalog.shop || {};
+      const visibleItems = (catalog.items || []).filter((item) => item.visible !== false);
+
+      // Populate shop info
+      document.getElementById('shop-name').textContent = shop.name || 'NAYAB BOOK AGENCY';
+      document.getElementById('shop-urdu-name').textContent = shop.urduName || 'نایاب بک ایجنسی زروبی';
+      document.getElementById('shop-subtitle').textContent = shop.subtitle || 'Books & All School Stationery';
+      document.getElementById('shop-city').textContent = shop.city || 'ZAROBI & TOPI';
+      document.getElementById('shop-badge').textContent = shop.badge || 'Wholesale & Retail';
+      document.getElementById('shop-urdu-tagline').textContent = shop.urduTagline || '';
+      document.getElementById('shop-guarantee-en').textContent = shop.guaranteeEnglish || 'Wholesale & Retail Rates Available';
+      document.getElementById('shop-guarantee-ur').textContent = shop.guaranteeUrdu || '';
+
+      const b1Phone = shop.branch1Phone || '0334-9249447';
+      const b2Phone = shop.branch2Phone || '0314-9765973';
+      const b1Digits = b1Phone.replace(/[^0-9]/g, '');
+      const b2Digits = b2Phone.replace(/[^0-9]/g, '');
+      const b1Wa = (shop.branch1Whatsapp || '923349249447').replace(/[^0-9]/g, '');
+      const b2Wa = (shop.branch2Whatsapp || '923149765973').replace(/[^0-9]/g, '');
+
+      document.getElementById('b1-name').textContent = shop.branch1Name || 'Zarobi Branch (زروبی)';
+      document.getElementById('b1-phone').textContent = b1Phone;
+      document.getElementById('b1-phone-link').href = 'tel:' + b1Digits;
+      document.getElementById('b1-address').textContent = shop.branch1Address || '';
+
+      document.getElementById('b2-name').textContent = shop.branch2Name || 'Topi Branch (ٹوپی)';
+      document.getElementById('b2-phone').textContent = b2Phone;
+      document.getElementById('b2-phone-link').href = 'tel:' + b2Digits;
+      document.getElementById('b2-address').textContent = shop.branch2Address || '';
+
+      document.getElementById('hero-wa-1').href = 'https://wa.me/' + b1Wa;
+      document.getElementById('hero-wa-1').textContent = 'Zarobi: ' + b1Phone;
+      document.getElementById('hero-wa-2').href = 'https://wa.me/' + b2Wa;
+      document.getElementById('hero-wa-2').textContent = 'Topi: ' + b2Phone;
+
+      document.getElementById('shop-team').textContent =
+        'Owner: ' + (shop.owner || 'Shafaqat Khan') + ' • Manager: ' + (shop.manager || 'Arshad Amin');
+
+      const categories = ['All Items', ...Array.from(new Set(visibleItems.map((i) => i.category).filter(Boolean)))];
+      let activeCategory = 'All Items';
+      let searchQuery = '';
+
+      const filterTabsEl = document.getElementById('filter-tabs');
+      const featuredEl = document.getElementById('featured-section');
+      const itemsEl = document.getElementById('items-section');
+      const dividerEl = document.getElementById('catalog-divider');
+      const emptyEl = document.getElementById('empty-state');
+      const countEl = document.getElementById('item-count');
+
+      function renderTabs() {
+        filterTabsEl.innerHTML = categories
+          .map(
+            (cat) =>
+              `<button type="button" class="filter-btn ${cat === activeCategory ? 'active' : ''}" data-cat="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`
+          )
+          .join('');
+
+        filterTabsEl.querySelectorAll('.filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCategory = btn.getAttribute('data-cat');
+            renderTabs();
+            renderItems();
+          });
+        });
+      }
+
+      function matchesFilter(item) {
+        const catMatch = activeCategory === 'All Items' || item.category === activeCategory;
+        if (!catMatch) return false;
+        if (!searchQuery) return true;
+        const haystack = [
+          item.title,
+          item.urduTitle,
+          item.category,
+          item.packInfo,
+          item.description,
+          ...(item.tags || []),
+          ...(item.highlights || [])
+        ]
+          .join(' ')
+          .toLowerCase();
+        return haystack.includes(searchQuery);
+      }
+
+      function stockBadgeClass(stock) {
+        const s = (stock || '').toLowerCase();
+        if (s.includes('out')) return 'out';
+        if (s.includes('limit')) return 'limited';
+        return '';
+      }
+
+      function renderItemCard(item, isFeatured) {
+        const stockText = item.stock || 'In Stock';
+        const stockCls = stockBadgeClass(stockText);
+        return `
+          <button type="button" class="item-card ${isFeatured ? 'featured-card' : ''}" data-item-id="${escapeHtml(item.id)}">
+            <div class="card-image-wrap">
+              <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+              ${item.badge ? `<span class="card-badge-float">${escapeHtml(item.badge)}</span>` : ''}
+              <span class="card-stock-float ${stockCls}">${escapeHtml(stockText)}</span>
+            </div>
+            <div class="card-content">
+              <div>
+                <div class="card-cat">${escapeHtml(item.category)}</div>
+                <div class="item-title">${escapeHtml(item.title)}</div>
+                ${item.urduTitle ? `<div class="item-urdu-title urdu-text">${escapeHtml(item.urduTitle)}</div>` : ''}
+              </div>
+              <div class="tech-pills">
+                ${(item.tags || []).slice(0, 4).map((t) => `<span class="tech-pill">${escapeHtml(t)}</span>`).join('')}
+              </div>
+              <div class="card-meta-footer">
+                <div class="meta-pills">
+                  <span class="price-pill">${escapeHtml(item.price || 'Wholesale Rate')}</span>
+                  ${item.packInfo ? `<span class="pack-pill">${escapeHtml(item.packInfo)}</span>` : ''}
+                </div>
+                <span class="click-cta">Details →</span>
+              </div>
+            </div>
+          </button>
+        `;
+      }
+
+      function renderItems() {
+        const filtered = visibleItems.filter(matchesFilter);
+        const featured = filtered.filter((i) => i.featured);
+        const standard = filtered.filter((i) => !i.featured);
+
+        countEl.textContent = `Showing ${filtered.length} of ${visibleItems.length} items`;
+
+        if (featured.length > 0) {
+          featuredEl.style.display = 'grid';
+          featuredEl.innerHTML = featured.map((i) => renderItemCard(i, true)).join('');
+        } else {
+          featuredEl.style.display = 'none';
+          featuredEl.innerHTML = '';
+        }
+
+        if (standard.length > 0) {
+          dividerEl.style.display = featured.length > 0 ? 'flex' : 'none';
+          itemsEl.style.display = 'grid';
+          itemsEl.innerHTML = standard.map((i) => renderItemCard(i, false)).join('');
+        } else {
+          dividerEl.style.display = 'none';
+          itemsEl.style.display = 'none';
+          itemsEl.innerHTML = '';
+        }
+
+        emptyEl.style.display = filtered.length === 0 ? 'block' : 'none';
+
+        document.querySelectorAll('[data-item-id]').forEach((card) => {
+          card.addEventListener('click', () => {
+            const id = card.getAttribute('data-item-id');
+            const item = visibleItems.find((i) => i.id === id);
+            if (item) openModal(item);
+          });
+        });
+      }
+
+      // MODAL LOGIC
+      const modalEl = document.getElementById('item-modal');
+      const modalCloseBtn = document.getElementById('modal-close');
+
+      function openModal(item) {
+        document.getElementById('modal-img').src = item.image || '';
+        document.getElementById('modal-img').alt = item.title || '';
+        document.getElementById('modal-category').textContent = item.category || '';
+        document.getElementById('modal-title').textContent = item.title || '';
+        document.getElementById('modal-urdu-title').textContent = item.urduTitle || '';
+        document.getElementById('modal-price').textContent = item.price || 'Wholesale Rate';
+        document.getElementById('modal-pack').textContent = item.packInfo || 'Single / Box';
+        document.getElementById('modal-stock').textContent = item.stock || 'In Stock';
+        document.getElementById('modal-desc').textContent = item.description || '';
+
+        const hlWrap = document.getElementById('modal-highlights-wrap');
+        const hlList = document.getElementById('modal-highlights-list');
+        if (item.highlights && item.highlights.length > 0) {
+          hlWrap.style.display = 'block';
+          hlList.innerHTML = item.highlights
+            .map((h) => `<li><span class="check-icon">✓</span><span>${escapeHtml(h)}</span></li>`)
+            .join('');
+        } else {
+          hlWrap.style.display = 'none';
+          hlList.innerHTML = '';
+        }
+
+        const waMsg = encodeURIComponent(
+          `Assalam-o-Alaikum Nayab Book Agency, I want rate & details for "${item.title}" (${item.packInfo || 'Wholesale/Retail'}).`
+        );
+        document.getElementById('modal-wa-1').href = `https://wa.me/${b1Wa}?text=${waMsg}`;
+        document.getElementById('modal-wa-1').textContent = `WhatsApp Zarobi (${b1Phone})`;
+        document.getElementById('modal-wa-2').href = `https://wa.me/${b2Wa}?text=${waMsg}`;
+        document.getElementById('modal-wa-2').textContent = `WhatsApp Topi (${b2Phone})`;
+
+        document.getElementById('modal-call-1').href = 'tel:' + b1Digits;
+        document.getElementById('modal-call-1').textContent = 'Call Zarobi: ' + b1Phone;
+        document.getElementById('modal-call-2').href = 'tel:' + b2Digits;
+        document.getElementById('modal-call-2').textContent = 'Call Topi: ' + b2Phone;
+
+        modalEl.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        modalEl.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      modalCloseBtn.addEventListener('click', closeModal);
+      modalEl.addEventListener('click', (e) => {
+        if (e.target === modalEl) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modalEl.classList.contains('open')) closeModal();
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        searchQuery = e.target.value.trim().toLowerCase();
+        renderItems();
+      });
+
+      renderTabs();
+      renderItems();
+    })();
+  </script>
+</body>
+</html>
