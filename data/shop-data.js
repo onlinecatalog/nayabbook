@@ -25,7 +25,7 @@ window.DEFAULT_SHOP_CATALOG = {
   "items": [
     {
       "id": "item-1797503495031",
-      "title": "Marker",
+      "title": "Marker Fancy",
       "urduTitle": "",
       "category": "Pens & Markers",
       "featured": false,
