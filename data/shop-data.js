@@ -24,28 +24,6 @@ window.DEFAULT_SHOP_CATALOG = {
   },
   "items": [
     {
-      "id": "item-1797503495031",
-      "title": "Marker Fancy",
-      "urduTitle": "",
-      "category": "Pens & Markers",
-      "featured": false,
-      "visible": true,
-      "image": "assets\/icons\/item-1797503504462.jpg",
-      "badge": "popular",
-      "price": "26",
-      "packInfo": "Single \/ Box",
-      "stock": "Limited Stock",
-      "tags": [
-        "Wholesale",
-        "School"
-      ],
-      "description": "",
-      "highlights": [
-        "High quality",
-        "Wholesale & retail available"
-      ]
-    },
-    {
       "id": "fancy-ball-pen",
       "title": "Fancy Diamond Ball Pen",
       "urduTitle": "فینسی بال پین",
